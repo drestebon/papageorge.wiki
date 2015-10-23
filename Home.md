@@ -1,1 +1,1 @@
-Papageorge ![](https://raw.githubusercontent.com/drestebon/papageorge/master/papageorge.svg)
+Papageorge ![](https://raw.githubusercontent.com/drestebon/papageorge/master/papageorge.png)
